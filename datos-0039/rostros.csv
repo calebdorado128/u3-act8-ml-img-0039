@@ -1,0 +1,13 @@
+Face_ID,Area_Rostro_Px,Confianza_Detector,Zona_Camara
+FC-001,900,0.55,Fondo
+FC-002,1100,0.58,Entrada Lejos
+FC-003,950,0.52,Fondo
+FC-004,1050,0.6,Pasillo
+FC-005,25000,0.98,Torniquete
+FC-006,28000,0.99,Cajero
+FC-007,26500,0.97,Puerta
+FC-008,30000,0.99,Torniquete
+FC-009,6400,0.82,Lobby
+FC-010,7200,0.85,Mostrador
+FC-011,6000,0.8,Lobby
+FC-012,6800,0.84,Pasillo Medio
